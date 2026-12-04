@@ -23,7 +23,7 @@ Both demonstrations run in the browser. They use fictional data, do not connect 
 | [Enterprise Database Security & Data Protection](https://jonathan-efrem.github.io/database-security.html) | Oracle user administration and query-time redaction |
 | [Book Ordering & Database Management](https://jonathan-efrem.github.io/django-application.html) | Django models, SQLite, dynamic templates and administrative permissions |
 
-Case studies include selected cropped original evidence and explain the difference between documented results, illustrative examples and tests that were not completed. Raw coursework, credentials and sensitive identifiers are not intentionally included.
+Case studies link to full PDF reports so readers can review the original screenshots, methodology and findings in context. The project pages distinguish documented results from illustrative examples and tests that were not completed.
 
 ## Website architecture
 
