@@ -2,14 +2,14 @@
 
 A professional portfolio showcasing hands-on academic projects in cybersecurity, Windows infrastructure, digital forensics, database security, and web development, alongside interactive defensive-security demonstrations.
 
-**[Visit the portfolio](https://joejoebean.github.io/)**
+**[Visit the portfolio](https://jonathan-efrem.github.io/)**
 
 ## Interactive demonstrations
 
 | Project | Explore |
 | --- | --- |
-| Security Operations Dashboard | [Open dashboard](https://joejoebean.github.io/soc-dashboard.html) — synthetic security events, filtering, triage, analytics, CSV export |
-| Email Security & Phishing Analysis | [Open analyzer](https://joejoebean.github.io/email-analyzer.html) — fictional message observations, explainable indicators, sanitized report export |
+| Security Operations Dashboard | [Open dashboard](https://jonathan-efrem.github.io/soc-dashboard.html) — synthetic security events, filtering, triage, analytics, CSV export |
+| Email Security & Phishing Analysis | [Open analyzer](https://jonathan-efrem.github.io/email-analyzer.html) — fictional message observations, explainable indicators, sanitized report export |
 
 Both demonstrations run in the browser. They use fictional data, do not connect to production systems, and do not perform real security enforcement or remediation.
 
@@ -17,11 +17,11 @@ Both demonstrations run in the browser. They use fictional data, do not connect 
 
 | Project | Technical focus |
 | --- | --- |
-| [Enterprise Windows Security & Hardening](https://joejoebean.github.io/windows-security.html) | Defender, JEA, Group Policy, WSUS, backup and recovery |
-| [Windows Infrastructure & PowerShell Automation](https://joejoebean.github.io/windows-infrastructure.html) | Active Directory, DHCP, DNS, monitoring and remote administration |
-| [Digital Forensics & Incident Investigation](https://joejoebean.github.io/forensics-evidence.html) | Forensic acquisition, integrity verification and incident analysis |
-| [Enterprise Database Security & Data Protection](https://joejoebean.github.io/database-security.html) | Oracle user administration and query-time redaction |
-| [Book Ordering & Database Management](https://joejoebean.github.io/django-application.html) | Django models, SQLite, dynamic templates and administrative permissions |
+| [Enterprise Windows Security & Hardening](https://jonathan-efrem.github.io/windows-security.html) | Defender, JEA, Group Policy, WSUS, backup and recovery |
+| [Windows Infrastructure & PowerShell Automation](https://jonathan-efrem.github.io/windows-infrastructure.html) | Active Directory, DHCP, DNS, monitoring and remote administration |
+| [Digital Forensics & Incident Investigation](https://jonathan-efrem.github.io/forensics-evidence.html) | Forensic acquisition, integrity verification and incident analysis |
+| [Enterprise Database Security & Data Protection](https://jonathan-efrem.github.io/database-security.html) | Oracle user administration and query-time redaction |
+| [Book Ordering & Database Management](https://jonathan-efrem.github.io/django-application.html) | Django models, SQLite, dynamic templates and administrative permissions |
 
 Case studies include selected cropped original evidence and explain the difference between documented results, illustrative examples and tests that were not completed. Raw coursework, credentials and sensitive identifiers are not intentionally included.
 
