@@ -29,6 +29,16 @@ dialog{background:#0d1b2a;border-color:#34647d}
 @media(max-width:680px){.links{background:#0b1625}}
 @media(max-width:420px){.skill-grid{grid-template-columns:1fr}}
 @media print{body{background:white;color:black}}
+
+/* Digital horizon: a procedural terrain instead of the floating node network. */
+.hero{background:radial-gradient(ellipse at 80% 36%,#252c6555,transparent 48%),radial-gradient(ellipse at 62% 85%,#086d7044,transparent 55%),linear-gradient(120deg,#050913 8%,#0b1025 56%,#0c1830);min-height:690px}
+.hero:before{background-image:radial-gradient(circle at 1px 1px,#9ec8ff22 1px,transparent 1.2px);background-size:34px 34px;mask-image:linear-gradient(90deg,transparent 20%,#000 100%);opacity:.5}
+.hero:after{height:100%;background:linear-gradient(90deg,#050913ee 0%,#050913b0 25%,#05091320 60%,transparent 100%),linear-gradient(0deg,#060b16 0%,transparent 24%);z-index:-1}
+#network{opacity:1}
+.terminal{background:linear-gradient(140deg,#111d36e8,#081420ef);border-color:#536a9c;box-shadow:0 22px 80px #0008,0 0 55px #6a77dd20}
+body{background:radial-gradient(ellipse at 0% 25%,#16324c44,transparent 36%),radial-gradient(ellipse at 95% 67%,#27255255,transparent 40%),#060b16}
+.section{background:radial-gradient(ellipse at 95% 0%,#1b285044,transparent 65%)}
+@media(max-width:680px){.hero{min-height:auto}.hero:after{background:linear-gradient(90deg,#050913c9,#05091320),linear-gradient(0deg,#060b16,transparent 22%)}}
 </style></head><body><a class="skip" href="#main">Skip to content</a><header class="nav"><div class="shell nav-inner"><a href="#main" class="brand"><span class="brand-mark">&gt;_</span><span>JONATHAN.E<small>CYBERSECURITY PORTFOLIO</small></span></a><button class="menu" aria-expanded="false" aria-controls="navigation">Menu</button><nav class="links" id="navigation" aria-label="Main navigation"><a href="#projects">Projects</a><a href="#skills">Toolkit</a><a href="#profile">Profile</a><a class="nav-cta" href="https://github.com/jonathan-efrem" target="_blank" rel="noopener noreferrer">GitHub ↗</a></nav></div></header>
 <main id="main"><section class="hero"><canvas id="network" aria-hidden="true"></canvas><div class="shell hero-inner"><div><div class="status"><span class="dot"></span> Seeking co-op opportunities</div><p class="eyebrow">Cybersecurity / Information Technology</p><h1>Jonathan<br>Efrem<span>Think secure.<br>Build with purpose.</span></h1><p class="intro">Cybersecurity student at Sheridan College with hands-on Windows security monitoring, digital forensics and network analysis experience, plus practical troubleshooting experience as a telecommunications technician.</p><div class="actions"><a class="btn primary" href="#projects">Explore my work <span aria-hidden="true">↘</span></a><a class="btn" href="#profile">Professional profile <span aria-hidden="true">↘</span></a><a class="btn" href="./soc-dashboard.html">Launch SOC demo <span aria-hidden="true">↗</span></a></div><div class="hero-meta"><span>Security-minded</span><span>Hands-on learning</span><span>IT & development</span></div></div><div class="terminal" aria-label="Decorative cybersecurity-themed profile panel"><div class="terminal-head"><div class="lights" aria-hidden="true"><i></i><i></i><i></i></div><span>portfolio // profile</span><span>01</span></div><div class="terminal-body"><p><span class="prompt">$</span> whoami<br><span class="value">Jonathan Efrem — cybersecurity student</span></p><p><span class="prompt">$</span> cat focus.txt<br><span class="value">digital forensics · secure systems · IT</span></p><div class="radar" aria-hidden="true"><span class="radar-label">VISUAL / NETWORK MAP</span><svg viewBox="0 0 240 160" fill="none"><defs><linearGradient id="rad" x1="0" x2="1"><stop stop-color="#69f5bd" stop-opacity="0"/><stop offset="1" stop-color="#69f5bd" stop-opacity=".4"/></linearGradient></defs><g stroke="#4b967a" opacity=".55"><circle cx="120" cy="80" r="66"/><circle cx="120" cy="80" r="45"/><circle cx="120" cy="80" r="24"/><path d="M120 14V146M54 80H186M73 33L167 127M167 33L73 127"/></g><path class="sweep" d="M120 80L120 14A66 66 0 0 1 182 57Z" fill="url(#rad)" stroke="#69f5bd" stroke-width=".8"/><g fill="#69f5bd"><circle cx="96" cy="46" r="3"/><circle cx="152" cy="104" r="3"/><circle cx="73" cy="91" r="2"/><circle cx="120" cy="80" r="4"/></g><g stroke="#69f5bd" opacity=".4" stroke-dasharray="3 4"><path d="M96 46L120 80L152 104M73 91L120 80"/></g></svg></div></div><div class="terminal-foot"><span><span class="dot"></span> PORTFOLIO INTERFACE</span><span>SIMULATED VISUAL</span></div></div></div></section>
 <section class="section" id="projects"><div class="shell"><div class="section-head"><div><p class="eyebrow">01 // Project archive</p><h2>Selected work.</h2><p class="sub">Explore my technical projects, results and interactive security demos.</p></div><div class="filters" role="group" aria-label="Filter projects"><button class="filter" data-filter="all" aria-pressed="true">All</button><button class="filter" data-filter="security" aria-pressed="false">Cybersecurity</button><button class="filter" data-filter="systems" aria-pressed="false">IT &amp; Systems</button><button class="filter" data-filter="networking" aria-pressed="false">Networking</button><button class="filter" data-filter="dev" aria-pressed="false">Development</button></div></div><div class="career-map" aria-label="Explore projects by career interest"><a href="./soc-dashboard.html"><strong>Security operations ↗</strong><span>Investigate synthetic alerts and review triage decisions.</span></a><a href="./windows-infrastructure.html"><strong>IT support &amp; infrastructure ↗</strong><span>Explore real Windows administration and recovery evidence.</span></a><a href="./database-security.html"><strong>Data protection ↗</strong><span>See Oracle access controls and interactive redaction.</span></a></div><div class="projects" id="project-grid"></div><noscript><p>Project areas: interactive SOC training dashboard, email security analyzer, Windows security and hardening, Windows infrastructure and automation, digital forensics, Oracle data redaction, and Django web development. Enable JavaScript to open the project cards.</p></noscript></div></section>
@@ -42,6 +52,79 @@ const esc=s=>s.replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&q
 const grid=document.getElementById('project-grid');grid.innerHTML=projects.map((p,i)=>`<article class="project" data-category="${p.category.join(' ')}"><div class="art" aria-hidden="true"><span class="stamp">// ${p.type}</span><svg viewBox="0 0 240 150" fill="none" stroke="#69f5bd" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">${drawings[p.art]}</svg><span class="stamp">FIG. ${p.number} / ILLUSTRATION</span></div><div class="project-body"><div class="project-top"><span>${p.number} / ${p.type}</span><span>${esc(p.kind||'ACADEMIC')}</span></div><h3>${esc(p.title)}</h3><p>${esc(p.desc)}</p><div class="tags">${p.tags.map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div></div><div class="project-actions"><a class="open-project" href="${esc(p.casePage)}">${esc(p.cardLabel||"Read case study")} <span aria-hidden="true">↗</span></a><button class="project-summary" data-project="${i}" aria-label="Quick overview of ${esc(p.title)}">Quick overview</button></div></article>`).join('');
 document.querySelectorAll('.filter').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));document.querySelectorAll('.project').forEach(p=>p.hidden=b.dataset.filter!=='all'&&!p.dataset.category.split(' ').includes(b.dataset.filter))}));
 const dialog=document.getElementById('detail'),content=document.getElementById('modal-content'),label=document.getElementById('modal-label');let opener;function show(title,html,source){opener=source;label.textContent=title;content.innerHTML=html;dialog.showModal();dialog.querySelector('.close').focus()}grid.addEventListener('click',e=>{const b=e.target.closest('[data-project]');if(!b)return;const p=projects[Number(b.dataset.project)];show('PROJECT FILE / '+p.type,`<h2 id="modal-title">${esc(p.title)}</h2><p>${esc(p.scope)}</p><h3>${p.kind==='INTERACTIVE DEMO'?'What you can try':'What I did'}</h3><ul>${p.areas.map(a=>`<li>${esc(a)}</li>`).join('')}</ul><div class="tags">${p.tags.map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div><div style="margin-top:20px"><a class="btn primary evidence-link" href="${esc(p.casePage)}">${esc(p.kind==='INTERACTIVE DEMO'?p.cardLabel:'View project & screenshots')} ↗</a></div>`,b)});dialog.querySelector('.close').addEventListener('click',()=>dialog.close());dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});dialog.addEventListener('close',()=>opener?.focus());const menu=document.querySelector('.menu'),nav=document.getElementById('navigation');menu.addEventListener('click',()=>{let open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open))});nav.addEventListener('click',e=>{if(e.target.closest('a')){nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}});
-// A decorative, local-only network animation. No data collection or external requests.
-const canvas=document.getElementById('network'),ctx=canvas.getContext('2d'),reduced=matchMedia('(prefers-reduced-motion: reduce)');let w,h,points=[],frame=0;function resize(){const r=canvas.getBoundingClientRect(),dpr=Math.min(devicePixelRatio||1,2);w=r.width;h=r.height;canvas.width=w*dpr;canvas.height=h*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);points=Array.from({length:Math.min(64,Math.max(22,Math.floor(w/20)))},(_,i)=>({x:w*(.23+Math.random()*.77),y:Math.random()*h,vx:(Math.random()-.5)*.26,vy:(Math.random()-.5)*.26,r:Math.random()*1.5+.6}));draw(false)}function draw(move){ctx.clearRect(0,0,w,h);for(let i=0;i<points.length;i++){let a=points[i];if(move){a.x+=a.vx;a.y+=a.vy;if(a.x<0||a.x>w)a.vx*=-1;if(a.y<0||a.y>h)a.vy*=-1}for(let j=i+1;j<points.length;j++){let b=points[j],d=Math.hypot(a.x-b.x,a.y-b.y);if(d<145){ctx.strokeStyle=`rgba(124,201,255,${(1-d/145)*.34})`;ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke()}}ctx.fillStyle=i%3===0?'rgba(105,245,189,.82)':'rgba(124,201,255,.78)';ctx.beginPath();ctx.arc(a.x,a.y,a.r,0,Math.PI*2);ctx.fill()}}function animate(){draw(true);frame=requestAnimationFrame(animate)}function start(){cancelAnimationFrame(frame);if(!reduced.matches&&!document.hidden)animate();else draw(false)}resize();start();window.addEventListener('resize',resize);document.addEventListener('visibilitychange',start);reduced.addEventListener?.('change',start);
+// Procedural digital terrain: entirely local and decorative.
+const canvas=document.getElementById('network');
+const ctx=canvas.getContext('2d');
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+let w=0,h=0,frame=0,visible=true,last=0;
+const cols=36,rows=23;
+function point(i,j,t){
+  const depth=j/rows;
+  const spread=.28+depth*1.8;
+  const u=(i/cols-.5);
+  const wave=Math.sin(u*10+depth*7-t*.64)*.52+Math.sin(u*17-depth*10+t*.42)*.26+Math.cos(depth*15-t*.5)*.22;
+  return [w*.72+u*w*spread,h*.40+depth*h*.82-wave*h*(.018+depth*.105)];
+}
+function draw(time){
+  if(!ctx||!w||!h)return;
+  ctx.clearRect(0,0,w,h);
+  const t=time*.001;
+  const mesh=Array.from({length:rows+1},(_,j)=>Array.from({length:cols+1},(_,i)=>point(i,j,t)));
+  ctx.lineWidth=.8;
+  for(let j=0;j<=rows;j++){
+    const a=.10+(j/rows)*.25;
+    ctx.strokeStyle='rgba(96,185,255,'+a+')';
+    ctx.beginPath();
+    mesh[j].forEach((p,i)=>i?ctx.lineTo(...p):ctx.moveTo(...p));
+    ctx.stroke();
+  }
+  for(let i=0;i<=cols;i++){
+    ctx.strokeStyle='rgba(94,233,217,.15)';
+    ctx.beginPath();
+    for(let j=0;j<=rows;j++){const p=mesh[j][i];j?ctx.lineTo(...p):ctx.moveTo(...p)}
+    ctx.stroke();
+  }
+  // Bright pulses travel along the contour lines.
+  for(let k=0;k<4;k++){
+    const j=5+k*4;
+    const pos=((t*.18+k*.26)%1)*cols;
+    const first=Math.max(0,Math.floor(pos)-4),end=Math.min(cols,Math.ceil(pos)+4);
+    for(let i=first;i<end;i++){
+      const a=Math.max(0,1-Math.abs(i+.5-pos)/4);
+      ctx.strokeStyle=k%2?'rgba(149,164,255,'+a*.85+')':'rgba(106,255,217,'+a*.85+')';
+      ctx.lineWidth=2;
+      ctx.beginPath();ctx.moveTo(...mesh[j][i]);ctx.lineTo(...mesh[j][i+1]);ctx.stroke();
+    }
+  }
+  // A few static star-like data markers above the horizon.
+  for(let i=0;i<38;i++){
+    const x=w*(.30+((i*73%101)/101)*.70),y=h*(.06+((i*37%97)/97)*.29);
+    const a=.16+.30*(.5+.5*Math.sin(t*.7+i*1.9));
+    ctx.fillStyle='rgba(154,207,255,'+a+')';
+    ctx.fillRect(x,y,i%6===0?2:1,i%6===0?2:1);
+  }
+}
+function resize(){
+  if(!ctx)return;
+  const r=canvas.getBoundingClientRect(),dpr=Math.min(window.devicePixelRatio||1,2);
+  w=r.width;h=r.height;canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);
+  ctx.setTransform(dpr,0,0,dpr,0,0);draw(reduced.matches?0:performance.now());
+}
+function animate(now){
+  if(now-last>=32){draw(now);last=now}
+  frame=requestAnimationFrame(animate);
+}
+function start(){
+  cancelAnimationFrame(frame);
+  if(!ctx)return;
+  if(reduced.matches){draw(0);return}
+  if(!document.hidden&&visible)frame=requestAnimationFrame(animate);
+}
+resize();start();
+window.addEventListener('resize',resize);
+document.addEventListener('visibilitychange',start);
+reduced.addEventListener?.('change',start);
+if('IntersectionObserver' in window){
+  new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;start()}).observe(canvas);
+}
 </script></body></html>
